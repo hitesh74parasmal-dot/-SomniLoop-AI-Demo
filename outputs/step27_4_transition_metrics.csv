@@ -1,0 +1,2 @@
+Accuracy,Precision,Recall,F1_Score,Total_Epochs,Initial_Training_Epochs,Evaluated_Epochs,Unevaluated_Epochs,Walk_Forward_Blocks,Prediction_Horizon,Block_Size
+0.8125,0.5233265720081136,0.7565982404692082,0.6187050359712231,2830,1132,1696,1134,57,2,30

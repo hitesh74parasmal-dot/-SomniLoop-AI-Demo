@@ -1,0 +1,2 @@
+Accuracy,Precision,Recall,F1_Score,Training_Epochs,Testing_Epochs
+0.9487632508833922,0.7714285714285715,0.5625,0.6506024096385542,2262,566

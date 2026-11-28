@@ -1,0 +1,22 @@
+SOMNILOOP AI - STEP 25 INTEGRATION REPORT
+
+Dataset: SC4002
+Total EEG epochs: 2830
+Average stability: 65.95
+Transition model accuracy: 0.9488
+Transition model precision: 0.7714
+Transition model recall: 0.5625
+Transition model F1: 0.6506
+
+Acoustic decision distribution:
+Acoustic_Decision
+NOT_EVALUATED    2264
+SUPPRESS          517
+DELAY              49
+
+IMPORTANT LIMITATIONS:
+- Transition target is derived from predicted sleep stages.
+- Transition predictions are evaluated on a chronological holdout from the same recording.
+- Acoustic decisions are experimental software outputs.
+- No real acoustic stimulation is delivered.
+- This system is not clinically validated.

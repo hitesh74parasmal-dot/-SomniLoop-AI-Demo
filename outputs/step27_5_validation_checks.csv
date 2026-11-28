@@ -1,0 +1,14 @@
+Validation,Status,Details
+Dataset loaded,PASS,Total epochs: 2830
+Predicted stage availability,PASS,All rows contain predicted stages.
+Valid sleep stages,PASS,Invalid stage rows: 0
+Walk-forward prediction coverage,PASS,1698 epochs received predictions.
+Chronological prediction range,PASS,Prediction range: 1132 to 2829
+Transition probabilities between 0 and 1,PASS,Invalid probabilities: 0
+Sleep stability range,PASS,Invalid stability rows: 0
+Valid acoustic decisions,PASS,Invalid decision rows: 0
+TRIGGER only in N2/N3,PASS,Invalid TRIGGER rows: 0
+TRIGGER transition risk below 0.35,PASS,Invalid risk rows: 0
+TRIGGER stability at least 70,PASS,Invalid stability rows: 0
+NOT_EVALUATED has no transition probability,PASS,Invalid rows: 0
+Evaluation rows contain valid predictions,PASS,Evaluated rows: 1696
